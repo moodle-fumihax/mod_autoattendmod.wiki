@@ -126,11 +126,11 @@ Log in to Moodle as admin user
 - Show current settings
 - **Edit settings** to go to the settings page.
 ### Dashboard
-- To use the Dashboard function, you need to execute **feserver** or **ltictr_proxy**.
+- To use the Dashboard function, you need to execute **ltictr_proxy**.
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/8319005a-12ce-47c7-b179-d973a4a78b64" width="70%">
 
 ### Charts
-- To use the Charts function, you need to execute **feserver** or **ltictr_proxy**.
+- To use the Charts function, you need to execute **ltictr_proxy**.
 #### Real Time Charts
 - Default period time is 90 minutes.
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="30%">
