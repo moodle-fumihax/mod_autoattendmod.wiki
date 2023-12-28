@@ -1,5 +1,3 @@
-# Index
-
 # Overview
 - The name of **mod_ltids** has been changed to [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) with the official release.
 - [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) is a module that supports the setting of LTI custom parameters in Moodle.
