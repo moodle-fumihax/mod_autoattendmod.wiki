@@ -1,5 +1,4 @@
 # 概要
-- **mod_ltids** は正式リリースに伴い，名称が [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) に変更になった．
 - [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
   - v1.2.0 (2022/07/10) 複数 Moodle Host のサポート
   - v1.3.0 (2022/07/19) JupyterHub API のサポート
