@@ -1,6 +1,3 @@
-# Index
-[[_TOC_]]
-
 # 概要
 - **mod_ltids** は正式リリースに伴い，名称が [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) に変更になった．
 - [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
