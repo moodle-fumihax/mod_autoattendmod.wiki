@@ -1,16 +1,16 @@
 # Overview
-- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git target=_blank) is a module that supports the setting of LTI custom parameters in Moodle.
+- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) is a module that supports the setting of LTI custom parameters in Moodle.
     - v1.2.0 (10/07/2022)  support of multi Moodle Hosts
     - v1.3.0 (19/07/2022)  support of JupyterHub API
     - **v1.4.0** (27/08/2023) support of REST
-- Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git target=_blank)
+- Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git)
     - It is useless unless used in combination with LTIContainerSpawner.
 
 * See also Wiki
     * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub)
     * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner)
 
-<img src="https://github.com/moodle-fumihax/mod_autoattendmod/assets/95947474/537790c6-e1b9-4d2b-8145-e8709ae8d356" width="65%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc" width="65%">
 
 - Note: Since **the xmlrpc function was removed** from the core in Moodle 4.1.5 or later, **REST** is now used for communication with ltictr_proxy and Moodle.
 
@@ -24,7 +24,7 @@
 - Login to the Moodle host and work as root.
 ```
 # cd [Moodle Path]/mod
-# git clone https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer.git
+# git clone https://github.com/moodle-fumihax/mod_lticontainer.git lticontainer
 # mv mod_lticontainer lticontainer
 # chown -R [Effective user of the www server].[Effective group of www servers] lticontainer
 Log in to Moodle as admin user
