@@ -1,16 +1,16 @@
 # Overview
-- [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) is a module that supports the setting of LTI custom parameters in Moodle.
+- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) is a module that supports the setting of LTI custom parameters in Moodle.
     - v1.2.0 (10/07/2022)  support of multi Moodle Hosts
     - v1.3.0 (19/07/2022)  support of JupyterHub API
     - **v1.4.0** (27/08/2023) support of REST
-- Used in combination with [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner)
+- Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git)
     - It is useless unless used in combination with LTIContainerSpawner.
 
 * See also Wiki
     * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub)
     * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner)
 
-<img src="uploads/ba29433830c9066e84ae8c52a2265358/LTICTR.png" width="65%">
+<img src="https://github.com/moodle-fumihax/mod_autoattendmod/assets/95947474/537790c6-e1b9-4d2b-8145-e8709ae8d356" width="65%">
 
 - Note: Since **the xmlrpc function was removed** from the core in Moodle 4.1.5 or later, **REST** is now used for communication with ltictr_proxy and Moodle.
 
