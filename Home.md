@@ -27,6 +27,7 @@
 # git clone https://github.com/moodle-fumihax/mod_lticontainer.git lticontainer
 # mv mod_lticontainer lticontainer
 # chown -R [Effective user of the www server].[Effective group of www servers] lticontainer
+
 Log in to Moodle as admin user
 ```
 
