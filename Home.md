@@ -36,7 +36,7 @@ Log in to Moodle as admin user
 #### Settings of Container and LTI
 - **JupyterHub (container host) URL**
     - URL to connect to upyterHub.
-    - ex.) https://www.jupyterhub.tuis.ac.jp:8000
+        - ex.) https://castor5.nsl.tuis.ac.jp:443
 - **Container system**
     - Select the container system to be used from Docker or Podman. (Select the one installed on your Moodle host)
 - **Container user**
@@ -127,18 +127,18 @@ Log in to Moodle as admin user
 - **Edit settings** to go to the settings page.
 ### Dashboard
 - To use the Dashboard function, you need to execute **feserver** or **ltictr_proxy**.
-<img src="uploads/71461918d61f7f5976847e66412d8525/dashboard.png" width="70%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/8319005a-12ce-47c7-b179-d973a4a78b64" width="70%">
 
 ### Charts
 - To use the Charts function, you need to execute **feserver** or **ltictr_proxy**.
 #### Real Time Charts
 - Default period time is 90 minutes.
-<img src="uploads/6045a52a9a06a10811d11a499099fe5b/realtime_per_task_BK.png" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="30%">
 
 #### Any Period Time Charts
 - Default period time is 7 days.
-<img src="uploads/ef178e4354c770b7d65782996648be46/per_user_BK.png" width="30%">
-<img src="uploads/7a9d95674afa32ef40c07727223acaef/per_task_BK.png" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="30%">
 
 ### LTI Connections
 - List of LTI connections (instances of external tools) under your control
@@ -258,7 +258,7 @@ Log in to Moodle as admin user
 #### Other custom parameters
 - **lms_sessionifo** 
     - The instance ID of this module and the ID of the corresponding LTI connection (external tool) instance are automatically set. ex. lms_sessionifo=6,13
-    - There is nothing for the user to worry about. This data is actually sent to the [**Feserver**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Feserver) feplg_nbws module or the [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy) .
+    - There is nothing for the user to worry about. This data is actually sent to the [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy) .
 - **lms_iframe**
     - iframe support. Automatically set.
     - It works without setting the host_url, but the default host_url is a bit lax for security reasons. Set the actual URL if you can. 
