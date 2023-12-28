@@ -10,7 +10,7 @@
     * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub)
     * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner)
 
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc" width="65%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc" width="50%">
 
 - Note: Since **the xmlrpc function was removed** from the core in Moodle 4.1.5 or later, **REST** is now used for communication with ltictr_proxy and Moodle.
 
@@ -162,7 +162,7 @@ Log in to Moodle as admin user
     - It is also possible to configure the Docker volume to be created when the data is updated. 
 
 * LTI custom parameter setting screen
-![LTI_Edit](uploads/97bfc80a4377e7d7045c08f381692337/LTI_Edit.png)
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/52b67680-a8b0-4f47-bc51-c8ff5fb5e77d">
 
 #### Accessible users
 - Relative to LTI custom parameter **lms_users**.
